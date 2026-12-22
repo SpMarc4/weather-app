@@ -16,8 +16,33 @@
 - Añadir estilo.
 - Añadir un componente 'loading' para mostrar cuando la información todavía no ha llegado a pantalla. Se peude utilizar DevTools para simular velocidades de red.
 
-## Next Steps
+## 1 - Next Steps 
 - Explorar API
 - Explorar que datasets necesitaré
 - Empezar a extraer endpoints
 - Empezar a pensar en la lógica y separación de responsabilidades
+
+### 1.1 - Datos necesarios
+
+- Pronóstico Actual:
+    - Icono clima
+    - Temperatura actual (F/ºC)
+    - Descripción clima (soleado/nublado/lluvioso/...)
+    - Fecha
+
+- Pronóstico diario -> Las 7 siguientes horas(incluida la actual)
+    - Hora
+    - Temperatura (F/ºC)
+
+- Pronóstico semanal -> Los 7 siguientes dias (incluidos el actual)
+    - Dia
+    - Icono clima
+    - % Lluvioso
+    - Temperatura mínima
+    - Temperatura máxima
+
+## 1,2 - Dinamismo imagen
+- Objeto privado key-valu
+    - key: nombre del tipo de clima (Ha de coincidir con el contrato de la API)
+    - value: ruta asociada a la imagen
+
